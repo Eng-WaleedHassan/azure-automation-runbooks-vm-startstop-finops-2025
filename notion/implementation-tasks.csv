@@ -1,0 +1,4 @@
+Task,Phase,Owner,Status
+Pre-Flight Backup,Phase 1,Eng. Waleed Hassan,Done
+Run scripts/Invoke-AzureVMWorkweekSchedule.ps1,Phase 2,Eng. Waleed Hassan,Done
+Post-Change Verification,Phase 3,Eng. Waleed Hassan,Done
